@@ -31,7 +31,16 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] **I. Foundational Concepts First**: Does the plan prioritize fundamental concepts before complex topics?
+- [ ] **II. Visual Learning**: Are there provisions for diagrams, illustrations, or images for major concepts?
+- [ ] **III. Accessible Language**: Is the language clear, concise, and accessible to a general audience?
+- [ ] **IV. Scientific Accuracy**: Is there a process for fact-checking against reputable sources?
+- [ ] **V. Engaging Narrative**: Does the plan promote a storytelling approach?
+- [ ] **VI. Logical Progression**: Do the chapters follow a logical sequence?
+- [ ] **VII. Interactive Elements**: Are interactive elements like QR codes or links considered?
+- [ ] **VIII. Consistent Style**: Is there a plan to maintain a consistent tone, formatting, and design?
+- [ ] **IX. Chapter Summaries**: Does each chapter plan include a summary of key takeaways?
+- [ ] **X. Further Exploration**: Does the plan include a bibliography and suggestions for further reading?
 
 ## Project Structure
 

@@ -44,6 +44,27 @@ description: "Task list template for feature implementation"
   ============================================================================
 -->
 
+<!--
+  ============================================================================
+  Example Tasks for CosmosBook (Content Project)
+  
+  The following are examples of tasks for a content-focused project like
+  CosmosBook, based on its constitution.
+  ============================================================================
+-->
+
+### Example User Story: Write Chapter 1 on "The Big Bang"
+
+- [ ] T001 [US1] Write draft for Chapter 1: "The Big Bang"
+- [ ] T002 [US1] Create diagram illustrating the expansion of the universe
+- [ ] T003 [US1] Fact-check all claims in Chapter 1 against scientific journals
+- [ ] T004 [US1] Review Chapter 1 draft for accessible language and engaging narrative
+- [ ] T005 [US1] Create a summary of key takeaways for Chapter 1
+- [ ] T006 [US1] Add a QR code link to a video about the Cosmic Microwave Background
+
+---
+
+
 ## Phase 1: Setup (Shared Infrastructure)
 
 **Purpose**: Project initialization and basic structure
